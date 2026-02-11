@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anime Gender Classification</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Anime Gender Classification</h2>
+
+    <input type="file" id="imageInput" accept="image/*" onchange="previewImage()" hidden>
+
+    <label for="imageInput" class="upload-btn">
+        Choose Anime Image
+    </label>
+
+    <p id="fileName">No file chosen</p>
+
+    <img id="preview">
+
+    <button onclick="predict()">Predict</button>
+
+    <div id="result"></div>
+</div>
+
+<script src="/static/js/main.js"></script>
+
+</body>
+</html>

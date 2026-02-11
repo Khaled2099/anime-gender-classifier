@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Background Image */
+    background: url("/static/images/bg1.jpg") no-repeat center center fixed;
+    background-size: cover;
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Dark overlay for readability */
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 15px;
+    width: 360px;
+    text-align: center;   /* keeps everything centered */
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+input[type="file"] {
+    margin-bottom: 15px;
+    color: white;
+}
+
+.upload-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.upload-btn:hover {
+    transform: scale(1.05);
+}
+
+#fileName {
+    margin-top: 10px;
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+button {
+    margin-top: 20px;
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+    border: none;
+    padding: 12px 35px;
+    border-radius: 30px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 8px 20px rgba(255, 105, 135, 0.4);
+}
+
+#preview {
+    display: none;
+    margin: 20px auto;   /* centers horizontally */
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid white;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 16px;
+}
